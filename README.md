@@ -53,4 +53,3 @@ Chamadas: `GaleriaImagens(1)`, `GaleriaPlantas(1)`, `AbrirGaleriaVideos(1)`, `Ab
 ## Pendências
 
 - Panoramas 360° (`assets/360/web/` e `assets/thumbs/360/`).
-- Planta tipo Bloco B 75,20 m² sem sala ampliada: não está em `assets/PLANTAS/`.
